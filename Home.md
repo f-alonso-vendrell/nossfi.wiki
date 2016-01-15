@@ -1,1 +1,1 @@
-Welcome to the nossfi wiki!
+[Instalation Instructions](https://github.com/f-alonso-vendrell/nossfi/wiki/Instalation-instructions)
