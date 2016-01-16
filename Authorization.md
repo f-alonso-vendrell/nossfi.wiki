@@ -1,4 +1,4 @@
-A user can be authorized for a particular resource to:
+A user not being Admin can be authorized for a particular resource to:
 
 * Read Only (R)
 * None (N)
