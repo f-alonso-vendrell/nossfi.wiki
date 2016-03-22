@@ -7,3 +7,4 @@
    *    you are sharing a spreadsheet online
    *    you have a spreadsheet in a common folder with other people
    *    you are using spreadsheets as a "form" to collect data
+   * you have a wiki with tables
