@@ -1,8 +1,8 @@
-=Forms V1.0
+<h1>Forms V1.0</h1>
 
 Forms is a Tool to ease creation of form templates and ease filling those templates
 
-==Forms goals are:
+<h2>Forms goals are:</h2>
 
 <ul>
 <li>Human focused, within a human organization everyone is capable of doing a request on behalf of himself or on behalf of others, errors can happen, but is better to have those errors fast so those that made them can learn and so they can be also fast fixed.</li>
