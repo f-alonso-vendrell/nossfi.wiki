@@ -32,3 +32,5 @@ bcrypt issue: ruby 2.2.2 windows 10
 http://stackoverflow.com/questions/33588735/loaderror-cannot-load-such-file-bcrypt-ext-on-windows-2008-x64-server
 
 6. Start rails server
+
+7. Change /public/starthere.html to let users what this nossfi is about
